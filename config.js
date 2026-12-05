@@ -1,6 +1,6 @@
 // Update the client details here. Dates use India Standard Time (+05:30).
 window.INVITE_CONFIG = {
-  bride: 'Swetha Kota',
+  bride: 'Esha(Swetha) Kota',
   groom: 'Sairam Ennam',
   family: 'Kota Family',
   eventDate: '2026-12-14T10:00:00+05:30',
